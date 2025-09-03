@@ -1,15 +1,15 @@
 {
-  "fullName": "Jason",
-  "emailAdress": "Jason@email.com",
+  "fullName": "yellapa",
+  "emailAdress": "test@email.com",
   "phoneNumber": {
-    "home": "123-456-7890",
-    "work": "098-765-4321"
+    "home": "6302586752",
+    "work": "7899282885"
   },
   "address": {
-    "country": "USA",
-    "street": "123 Main St",
-    "city": "Anytown",
-    "state": "CA",
-    "zip": "12345"
+    "country": "india",
+    "street": "main street",
+    "city": "my town",
+    "state": "my state",
+    "zip": "51875"
   }
 }

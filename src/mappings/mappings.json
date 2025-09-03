@@ -1,14 +1,13 @@
+
+
 [
-  {
-    "pipedriveKey": "name",
-    "inputKey": "fullName"
-  },
-  {
-    "pipedriveKey": "email",
-    "inputKey": "emailAdress"
-  },
-  {
-    "pipedriveKey": "phone",
-    "inputKey": "phone.home"
-  }
+  { "pipedriveKey": "name", "inputKey": "fullName" },
+  { "pipedriveKey": "email", "inputKey": "emailAdress" },
+  { "pipedriveKey": "phone", "inputKey": "phone.home" },
+  { "pipedriveKey": "phone2", "inputKey": "phone.work" },
+  { "pipedriveKey": "address", "inputKey": "address.street" },
+  { "pipedriveKey": "city", "inputKey": "address.city" },
+  { "pipedriveKey": "state", "inputKey": "address.state" },
+  { "pipedriveKey": "zip", "inputKey": "address.zip" },
+  { "pipedriveKey": "country", "inputKey": "address.country" }
 ]
